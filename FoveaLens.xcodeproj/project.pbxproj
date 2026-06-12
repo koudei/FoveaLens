@@ -1,0 +1,580 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		99D0D5DF2FDC6D4500D1DC7C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 99D0D5C62FDC6D4300D1DC7C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99D0D5CD2FDC6D4300D1DC7C;
+			remoteInfo = FoveaLens;
+		};
+		99D0D5E92FDC6D4500D1DC7C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 99D0D5C62FDC6D4300D1DC7C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99D0D5CD2FDC6D4300D1DC7C;
+			remoteInfo = FoveaLens;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		99D0D5CE2FDC6D4300D1DC7C /* FoveaLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoveaLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		99D0D5DE2FDC6D4500D1DC7C /* FoveaLensTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FoveaLensTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		99D0D5E82FDC6D4500D1DC7C /* FoveaLensUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FoveaLensUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		99D0D5D02FDC6D4300D1DC7C /* FoveaLens */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoveaLens;
+			sourceTree = "<group>";
+		};
+		99D0D5E12FDC6D4500D1DC7C /* FoveaLensTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoveaLensTests;
+			sourceTree = "<group>";
+		};
+		99D0D5EB2FDC6D4500D1DC7C /* FoveaLensUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoveaLensUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		99D0D5CB2FDC6D4300D1DC7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99D0D5DB2FDC6D4500D1DC7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99D0D5E52FDC6D4500D1DC7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		99D0D5C52FDC6D4300D1DC7C = {
+			isa = PBXGroup;
+			children = (
+				99D0D5D02FDC6D4300D1DC7C /* FoveaLens */,
+				99D0D5E12FDC6D4500D1DC7C /* FoveaLensTests */,
+				99D0D5EB2FDC6D4500D1DC7C /* FoveaLensUITests */,
+				99D0D5CF2FDC6D4300D1DC7C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		99D0D5CF2FDC6D4300D1DC7C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				99D0D5CE2FDC6D4300D1DC7C /* FoveaLens.app */,
+				99D0D5DE2FDC6D4500D1DC7C /* FoveaLensTests.xctest */,
+				99D0D5E82FDC6D4500D1DC7C /* FoveaLensUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		99D0D5CD2FDC6D4300D1DC7C /* FoveaLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99D0D5F22FDC6D4500D1DC7C /* Build configuration list for PBXNativeTarget "FoveaLens" */;
+			buildPhases = (
+				99D0D5CA2FDC6D4300D1DC7C /* Sources */,
+				99D0D5CB2FDC6D4300D1DC7C /* Frameworks */,
+				99D0D5CC2FDC6D4300D1DC7C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				99D0D5D02FDC6D4300D1DC7C /* FoveaLens */,
+			);
+			name = FoveaLens;
+			packageProductDependencies = (
+			);
+			productName = FoveaLens;
+			productReference = 99D0D5CE2FDC6D4300D1DC7C /* FoveaLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+		99D0D5DD2FDC6D4500D1DC7C /* FoveaLensTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99D0D5F52FDC6D4500D1DC7C /* Build configuration list for PBXNativeTarget "FoveaLensTests" */;
+			buildPhases = (
+				99D0D5DA2FDC6D4500D1DC7C /* Sources */,
+				99D0D5DB2FDC6D4500D1DC7C /* Frameworks */,
+				99D0D5DC2FDC6D4500D1DC7C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99D0D5E02FDC6D4500D1DC7C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				99D0D5E12FDC6D4500D1DC7C /* FoveaLensTests */,
+			);
+			name = FoveaLensTests;
+			packageProductDependencies = (
+			);
+			productName = FoveaLensTests;
+			productReference = 99D0D5DE2FDC6D4500D1DC7C /* FoveaLensTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		99D0D5E72FDC6D4500D1DC7C /* FoveaLensUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 99D0D5F82FDC6D4500D1DC7C /* Build configuration list for PBXNativeTarget "FoveaLensUITests" */;
+			buildPhases = (
+				99D0D5E42FDC6D4500D1DC7C /* Sources */,
+				99D0D5E52FDC6D4500D1DC7C /* Frameworks */,
+				99D0D5E62FDC6D4500D1DC7C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				99D0D5EA2FDC6D4500D1DC7C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				99D0D5EB2FDC6D4500D1DC7C /* FoveaLensUITests */,
+			);
+			name = FoveaLensUITests;
+			packageProductDependencies = (
+			);
+			productName = FoveaLensUITests;
+			productReference = 99D0D5E82FDC6D4500D1DC7C /* FoveaLensUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		99D0D5C62FDC6D4300D1DC7C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					99D0D5CD2FDC6D4300D1DC7C = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					99D0D5DD2FDC6D4500D1DC7C = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 99D0D5CD2FDC6D4300D1DC7C;
+					};
+					99D0D5E72FDC6D4500D1DC7C = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = 99D0D5CD2FDC6D4300D1DC7C;
+					};
+				};
+			};
+			buildConfigurationList = 99D0D5C92FDC6D4300D1DC7C /* Build configuration list for PBXProject "FoveaLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 99D0D5C52FDC6D4300D1DC7C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 99D0D5CF2FDC6D4300D1DC7C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				99D0D5CD2FDC6D4300D1DC7C /* FoveaLens */,
+				99D0D5DD2FDC6D4500D1DC7C /* FoveaLensTests */,
+				99D0D5E72FDC6D4500D1DC7C /* FoveaLensUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		99D0D5CC2FDC6D4300D1DC7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99D0D5DC2FDC6D4500D1DC7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99D0D5E62FDC6D4500D1DC7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		99D0D5CA2FDC6D4300D1DC7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99D0D5DA2FDC6D4500D1DC7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99D0D5E42FDC6D4500D1DC7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		99D0D5E02FDC6D4500D1DC7C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99D0D5CD2FDC6D4300D1DC7C /* FoveaLens */;
+			targetProxy = 99D0D5DF2FDC6D4500D1DC7C /* PBXContainerItemProxy */;
+		};
+		99D0D5EA2FDC6D4500D1DC7C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99D0D5CD2FDC6D4300D1DC7C /* FoveaLens */;
+			targetProxy = 99D0D5E92FDC6D4500D1DC7C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		99D0D5F02FDC6D4500D1DC7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		99D0D5F12FDC6D4500D1DC7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		99D0D5F32FDC6D4500D1DC7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kainishimuro-icloud.com.FoveaLens";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		99D0D5F42FDC6D4500D1DC7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kainishimuro-icloud.com.FoveaLens";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		99D0D5F62FDC6D4500D1DC7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kainishimuro-icloud.com.FoveaLensTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoveaLens.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FoveaLens";
+			};
+			name = Debug;
+		};
+		99D0D5F72FDC6D4500D1DC7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kainishimuro-icloud.com.FoveaLensTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoveaLens.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FoveaLens";
+			};
+			name = Release;
+		};
+		99D0D5F92FDC6D4500D1DC7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kainishimuro-icloud.com.FoveaLensUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FoveaLens;
+			};
+			name = Debug;
+		};
+		99D0D5FA2FDC6D4500D1DC7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MU6UBA5N37;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "kainishimuro-icloud.com.FoveaLensUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FoveaLens;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		99D0D5C92FDC6D4300D1DC7C /* Build configuration list for PBXProject "FoveaLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99D0D5F02FDC6D4500D1DC7C /* Debug */,
+				99D0D5F12FDC6D4500D1DC7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99D0D5F22FDC6D4500D1DC7C /* Build configuration list for PBXNativeTarget "FoveaLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99D0D5F32FDC6D4500D1DC7C /* Debug */,
+				99D0D5F42FDC6D4500D1DC7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99D0D5F52FDC6D4500D1DC7C /* Build configuration list for PBXNativeTarget "FoveaLensTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99D0D5F62FDC6D4500D1DC7C /* Debug */,
+				99D0D5F72FDC6D4500D1DC7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		99D0D5F82FDC6D4500D1DC7C /* Build configuration list for PBXNativeTarget "FoveaLensUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99D0D5F92FDC6D4500D1DC7C /* Debug */,
+				99D0D5FA2FDC6D4500D1DC7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 99D0D5C62FDC6D4300D1DC7C /* Project object */;
+}
